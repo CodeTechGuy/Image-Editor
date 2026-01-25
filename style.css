@@ -102,6 +102,12 @@ main section .right {
     gap: var(--gutter-md);
 }
 
+main section .right .filters {
+    display: flex;
+    flex-direction: column;
+    gap: var(--gutter-lg);
+}
+
 main section .right .filter {
     display: flex;
     flex-direction: column;
@@ -118,8 +124,26 @@ main section .right .filter input {
     appearance: none;
 }
 
+main section .right .filter input::-webkit-slider-thumb {
+    width: 1rem;
+    height: 1rem;
+    background: var(--bg-primary-color);
+    border: 2px solid var(--bg-active-color);
+    border-radius: 50%;
+    cursor: pointer;
+    appearance: none;
+    margin-top: -0.3rem;   
+}
+
 main section .right .filter input::-webkit-slider-runnable-track {
     height: 0.4rem;
     background: var(--bg-active-color);
-    border-radius: var(--border-radius-sm);
+    /* border-radius: var(--border-radius-sm); */
+    border-radius: 2px;
+}
+
+canvas {
+    /* background-color: aquamarine; */
+    max-width: 90%;
+    max-height: 90vh;
 }
