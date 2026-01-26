@@ -145,5 +145,6 @@ main section .right .filter input::-webkit-slider-runnable-track {
 canvas {
     /* background-color: aquamarine; */
     max-width: 90%;
-    max-height: 90vh;
+    max-height: 80vh;
+    display: none;
 }
